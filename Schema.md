@@ -20,7 +20,6 @@
 | hike_name   | string    | not null, indexed, unique w/ park      |
 | state       | string    | not null                               |
 | city        | string    | not null                               |
-| county      | string    | not null                               |
 | latitude    | float     | not null                               |
 | longitude   | float     | not null                               |
 | zipcode     | integer   | not null                               |
