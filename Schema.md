@@ -50,11 +50,13 @@
 | column_name | data_type | details                                |
 |-------------|-----------|----------------------------------------|
 | id          | integer   | not null, primary key                  |
-| park_id     | bigint    | not null, foreign key, indexed, unique |
-| reviewer_id | bigint    | not null, foreign key, indexed unique  |
+| hike_id     | bigint    | not null, foreign key, indexed         |
+| user_id     | bigint    | not null, foreign key, indexed         |
 | content     | textarea  | not null                               |
-| diff_rating | string    | not null                               |
-| enjoyment   | int       | not null                               |
+| stars       | int       | not null                               |
+| act_type    | int       | not null                               |
+| conditions  | string    |                                        |
 | date_posted | date      | not null                               |
-* belongs_to reviewer (user)
-* belongs_to park
+
+* belongs_to user
+* belongs_to hike
